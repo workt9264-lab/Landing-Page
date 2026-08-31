@@ -1,0 +1,127 @@
+
+:root {
+  --bg: #0F172A;
+  --card: #1E293B;
+
+  --primary: #38bdf8;
+  --primary-hover: #0ea5e9;
+
+  --text: #F8FAFC;
+  --text-muted: #94A3B8;
+
+  --border: #334155;
+  --success: #28eb6f;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  min-height: 100dvh;
+  background: var(--bg);
+  background-position: top left;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  padding-inline: 1rem;
+  padding: 1rem;
+}
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 2rem 1.5rem;
+  background-color: var(--card);
+  box-shadow: 0 6px 30px rgba(0,0,0,0.25);;
+}
+.card .logo a {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: var(--primary);
+  margin-bottom: .8rem;
+  text-decoration: none;
+}
+.card h1 {
+  font-style: 1.7rem;
+  color: var(--text);
+  font-weight: 800;
+  letter-spacing: -0.1px;
+}
+.card p {
+  color: var(--text-muted);
+  font-size: .85rem;
+  margin-bottom: 1.5rem;
+}
+.field {
+  margin-bottom: 1rem;
+}
+label {
+  display: block;
+  margin-bottom: .3rem;
+  font-size: .8rem;
+  color: var(--text-muted);
+}
+input {
+  width: 100%;
+  background-color: #28313f;
+  border: 1px solid var(--border);
+  padding: .7rem .9rem;
+  border-radius: 12px;
+  color: var(--text);
+  outline: none;
+  font-size: .95rem;
+}
+input:focus {
+  border-color: var(--primary-hover);
+}
+input::placeholder {
+  color: var(--text-muted);
+}
+input:not(:placeholder-shown):invalid {
+  border-color:#ff36b8;
+}
+.terms {
+    display: flex;
+    justify-content: start;
+    gap: 1rem;
+    padding-bottom: .5rem;
+}
+.terms input{
+    width: 18px;
+    height: 18px;
+}
+.terms label {
+    font-size: .95rem;
+}
+button {
+  width: 100%;
+  padding: .8rem 0;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  background-color: var(--primary);
+  color: var(--text);
+  transition: background .3s ease;
+  margin-bottom: 1.5rem;
+}
+button:hover {
+  background-color: var(--primary-hover);
+}
+.footer-note {
+  text-align: center;
+}
+.footer-note a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color .3s;
+}
+.footer-note a:hover {
+  text-decoration: underline;
+  color: var(--primary-hover);
+}
